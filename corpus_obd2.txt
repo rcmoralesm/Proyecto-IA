@@ -1,0 +1,31 @@
+Código P0300: Fallo de encendido aleatorio o en múltiples cilindros.
+Significado: El PCM detecta fallos de combustión intermitentes o repetitivos en dos o más cilindros sin aislarse a uno solo.
+Causas probables: 1) Bujías desgastadas, con calibración incorrecta o contaminadas; 2) Bobinas de encendido, cables de alta tensión o módulos de encendido defectuosos; 3) Inyectores sucios/obstruidos, baja presión de combustible o fuga de vacío en el múltiple de admisión.
+Pasos de diagnóstico: 1) Leer datos congelados (*freeze frame*), RPM, carga del motor y compensaciones de combustible (LTFT/STFT); 2) Inspeccionar estado de bujías y bobinas (intercambiar bobinas entre cilindros si aplica); 3) Verificar presión de combustible y estanqueidad de vacío.
+Solución recomendada y dificultad: Reemplazar bujías o bobinas dañadas, limpiar inyectores o corregir fugas de vacío según hallazgos. Dificultad: Media.
+
+Código P0171: Sistema demasiado pobre (Banco 1).
+Significado: El sensor de oxígeno del Banco 1 (lado del cilindro 1) indica exceso de oxígeno en los gases de escape y la computadora ha incrementado el pulso de inyección al límite sin lograr compensar.
+Causas probables: 1) Fugas de vacío aguas abajo del sensor MAF o mangueras/empaques de admisión agrietados; 2) Sensor MAF sucio o con lectura subestimada; 3) Baja presión de combustible (bomba débil, regulador o filtro obstruido) o inyectores parcialmente tapados.
+Pasos de diagnóstico: 1) Comparar STFT y LTFT en ralentí y a 2,500 RPM para distinguir fuga de vacío vs. problema de combustible/MAF; 2) Inspeccionar mangueras de vacío y ductos de admisión; 3) Limpiar el sensor MAF con limpiador específico y medir presión de combustible.
+Solución recomendada y dificultad: Sellar fugas de vacío, limpiar o sustituir el sensor MAF o restaurar la presión de combustible. Dificultad: Baja a Media.
+
+Código P0420: Eficiencia del sistema catalítico por debajo del umbral (Banco 1).
+Significado: La señal del sensor de oxígeno trasero (post-catalizador) imita demasiado de cerca la del sensor delantero (pre-catalizador), indicando que el catalizador no está almacenando/oxidando gases como corresponde.
+Causas probables: 1) Catalizador envejecido, fundido o contaminado; 2) Fuga en el escape antes o cerca del catalizador; 3) Sensor de oxígeno trasero lento/defectuoso o fallos de encendido/mezcla (P0300/P0171) no corregidos previamente.
+Pasos de diagnóstico: 1) Resolver primero cualquier código de encendido o mezcla pobre; 2) Revisar fugas en el escape y monitorear con escáner los voltajes de O2 delantero y trasero; 3) Medir temperatura de entrada y salida del catalizador.
+Solución recomendada y dificultad: Reparar fugas de escape o sensor O2 si corresponde; si el catalizador está agotado, reemplazarlo. Dificultad: Media a Alta.
+
+Código P0128: Temperatura del refrigerante por debajo del termostato.
+Significado: El motor no alcanza la temperatura de operación esperada dentro del tiempo o recorrido establecido por el PCM.
+Causas probables: 1) Termostato pegado en posición abierta; 2) Sensor ECT (temperatura de refrigerante) con lectura errónea; 3) Nivel bajo de refrigerante o purga incompleta del circuito.
+Pasos de diagnóstico: 1) Verificar nivel de refrigerante y revisar datos en vivo de ECT desde arranque en frío; 2) Comprobar si la manguera superior del radiador se calienta demasiado rápido antes de abrir el termostato; 3) Contrastar lectura del sensor ECT con termómetro infrarrojo en la carcasa.
+Solución recomendada y dificultad: Reponer refrigerante y purgar aire, o reemplazar termostato/sensor ECT según prueba. Dificultad: Baja.
+
+Código P0401: Flujo insuficiente de recirculación de gases de escape (EGR).
+Significado: El PCM detecta menor variación de mezcla o flujo de lo esperado cuando comanda la apertura de la válvula EGR.
+Causas probables: 1) Conductos o puertos de EGR obstruidos con carbón/hollín; 2) Válvula EGR atascada o con actuador/diafragma defectuoso; 3) Sensor DPFE / presión diferencial o vacío de control defectuoso.
+Pasos de diagnóstico: 1) Comandar la apertura de la EGR con escáner bidireccional y observar cambios en MAP/mezcla/ralentí; 2) Desmontar e inspeccionar acumulación de carbón en válvula y conductos; 3) Verificar líneas de vacío o señales del sensor asociado.
+Solución recomendada y dificultad: Limpiar conductos y válvula EGR de depósitos de carbón o sustituir válvula/sensor dañado. Dificultad: Media.
+
+Advertencias de seguridad: Trabajar en lugar ventilado (riesgo de monóxido de carbono), evitar ropa suelta cerca de correas/ventiladores en giro, no abrir el tapón del radiador con el motor caliente y desconectar batería antes de manipular conectores o componentes sensibles.

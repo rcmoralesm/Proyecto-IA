@@ -1,0 +1,25 @@
+{"timestamp_utc": "2026-11-25T18:24:24.452958+00:00", "trace_id": "d44907a1c272", "etapa": "arranque", "estado": "error", "detalle": "Falta GOOGLE_API_KEY en el entorno o archivo .env."}
+{"timestamp_utc": "2026-11-25T18:27:32.090185+00:00", "trace_id": "4b02ba34738d", "etapa": "arranque", "estado": "error", "detalle": "Falta GOOGLE_API_KEY en el entorno o archivo .env."}
+{"timestamp_utc": "2026-11-25T20:07:59.241568+00:00", "trace_id": "49d719653f46", "etapa": "indexacion", "estado": "cache_hit", "corpus_sha256": "cd3c044ba52edff5c60e7a6342f2b3f3d149f6154feb38bcdf46c2821a368295"}
+{"timestamp_utc": "2026-11-25T20:07:59.306086+00:00", "trace_id": "49d719653f46", "etapa": "arranque", "estado": "ok", "prompt_huella": "7da9acaf1d4f"}
+{"timestamp_utc": "2026-11-25T20:09:04.746288+00:00", "trace_id": "ebc01303c869", "etapa": "indexacion", "estado": "cache_hit", "corpus_sha256": "cd3c044ba52edff5c60e7a6342f2b3f3d149f6154feb38bcdf46c2821a368295"}
+{"timestamp_utc": "2026-11-25T20:09:04.800257+00:00", "trace_id": "ebc01303c869", "etapa": "arranque", "estado": "ok", "prompt_huella": "7da9acaf1d4f"}
+{"timestamp_utc": "2026-11-25T20:09:26.114205+00:00", "trace_id": "6a26aff90d84", "etapa": "seguridad_entrada", "estado": "aprobada"}
+{"timestamp_utc": "2026-11-25T20:09:27.074400+00:00", "trace_id": "6a26aff90d84", "etapa": "recuperacion_rag", "estado": "completada", "chunks_recuperados": 2, "chunks_descartados": 0}
+{"timestamp_utc": "2026-11-25T20:09:57.327665+00:00", "trace_id": "f4147bc6f57e", "etapa": "indexacion", "estado": "cache_hit", "corpus_sha256": "cd3c044ba52edff5c60e7a6342f2b3f3d149f6154feb38bcdf46c2821a368295"}
+{"timestamp_utc": "2026-11-25T20:09:57.397359+00:00", "trace_id": "f4147bc6f57e", "etapa": "arranque", "estado": "ok", "prompt_huella": "7da9acaf1d4f"}
+{"timestamp_utc": "2026-11-25T20:10:10.990481+00:00", "trace_id": "e45736d1141b", "etapa": "seguridad_entrada", "estado": "aprobada"}
+{"timestamp_utc": "2026-11-25T20:10:11.978073+00:00", "trace_id": "e45736d1141b", "etapa": "recuperacion_rag", "estado": "completada", "chunks_recuperados": 2, "chunks_descartados": 0}
+{"timestamp_utc": "2026-11-25T20:11:56.439417+00:00", "trace_id": "0a267576cf7d", "etapa": "indexacion", "estado": "cache_hit", "corpus_sha256": "cd3c044ba52edff5c60e7a6342f2b3f3d149f6154feb38bcdf46c2821a368295"}
+{"timestamp_utc": "2026-11-25T20:11:56.490922+00:00", "trace_id": "0a267576cf7d", "etapa": "arranque", "estado": "ok", "prompt_huella": "7da9acaf1d4f"}
+{"timestamp_utc": "2026-11-25T20:12:19.793327+00:00", "trace_id": "b5a143ccd71b", "etapa": "seguridad_entrada", "estado": "aprobada"}
+{"timestamp_utc": "2026-11-25T20:12:20.765108+00:00", "trace_id": "b5a143ccd71b", "etapa": "recuperacion_rag", "estado": "completada", "chunks_recuperados": 2, "chunks_descartados": 0}
+{"timestamp_utc": "2026-11-25T20:12:22.956478+00:00", "trace_id": "b5a143ccd71b", "etapa": "generacion", "estado": "ok", "session_id": "sesion_usuario_1", "codigo_obd2": "P0420", "prompt_huella": "7da9acaf1d4f", "chunks_recuperados": 2, "chunks_descartados": 0, "tokens": {"input_tokens": 325, "output_tokens": 146, "total_tokens": 471}}
+{"timestamp_utc": "2026-11-25T20:12:27.232376+00:00", "trace_id": "6ce1d4396336", "etapa": "seguridad_entrada", "estado": "aprobada"}
+{"timestamp_utc": "2026-11-25T20:12:28.165132+00:00", "trace_id": "6ce1d4396336", "etapa": "recuperacion_rag", "estado": "completada", "chunks_recuperados": 2, "chunks_descartados": 0}
+{"timestamp_utc": "2026-11-25T20:12:34.283591+00:00", "trace_id": "6ce1d4396336", "etapa": "generacion", "estado": "ok", "session_id": "sesion_usuario_1", "codigo_obd2": "P0920", "prompt_huella": "7da9acaf1d4f", "chunks_recuperados": 2, "chunks_descartados": 0, "tokens": {"input_tokens": 550, "output_tokens": 76, "total_tokens": 626}}
+{"timestamp_utc": "2026-11-26T19:01:52.612001+00:00", "trace_id": "09392abb296f", "etapa": "indexacion", "estado": "cache_hit", "corpus_sha256": "cd3c044ba52edff5c60e7a6342f2b3f3d149f6154feb38bcdf46c2821a368295"}
+{"timestamp_utc": "2026-11-26T19:01:53.885539+00:00", "trace_id": "09392abb296f", "etapa": "arranque", "estado": "ok", "prompt_huella": "7da9acaf1d4f"}
+{"timestamp_utc": "2026-11-26T19:02:14.460262+00:00", "trace_id": "8ed3ab50734f", "etapa": "seguridad_entrada", "estado": "aprobada"}
+{"timestamp_utc": "2026-11-26T19:02:15.535897+00:00", "trace_id": "8ed3ab50734f", "etapa": "recuperacion_rag", "estado": "completada", "chunks_recuperados": 2, "chunks_descartados": 0}
+{"timestamp_utc": "2026-11-26T19:02:20.867643+00:00", "trace_id": "8ed3ab50734f", "etapa": "generacion", "estado": "ok", "session_id": "sesion_usuario_1", "codigo_obd2": "P0300", "prompt_huella": "7da9acaf1d4f", "chunks_recuperados": 2, "chunks_descartados": 0, "tokens": {"input_tokens": 353, "output_tokens": 121, "total_tokens": 474}}

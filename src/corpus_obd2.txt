@@ -1,0 +1,13 @@
+Código P0300: Fallo de encendido aleatorio o en múltiples cilindros.
+Significado: El PCM detecta fallos de combustión intermitentes o repetitivos en dos o más cilindros sin aislarse a uno solo.
+Causas probables: bujías desgastadas, bobinas o cables de encendido defectuosos, inyectores sucios o baja presión de combustible.
+Pasos de diagnóstico: revisar datos congelados y LTFT/STFT, inspeccionar bujías y bobinas, y verificar presión de combustible y vacío.
+Solución recomendada y dificultad: sustituir componentes de encendido dañados, limpiar inyectores o reparar fugas. Dificultad: Media.
+
+Código P0171: Sistema demasiado pobre (Banco 1).
+Significado: El sensor de oxígeno del Banco 1 indica exceso de oxígeno y la mezcla se empobrece más allá del ajuste esperado.
+Causas probables: fugas de vacío en admisión, sensor MAF sucio o con lectura errónea, o baja presión de combustible.
+Pasos de diagnóstico: comparar STFT y LTFT a ralentí y a 2,500 RPM, revisar mangueras de vacío y limpiar/verificar sensor MAF y combustible.
+Solución recomendada y dificultad: reparar fugas de vacío, limpiar o cambiar el sensor MAF o corregir presión de combustible. Dificultad: Baja a Media.
+
+Advertencia de seguridad general: Trabaje siempre en un área ventilada, desconecte la batería antes de manipular componentes eléctricos complejos y evite tocar el sistema de escape caliente.
